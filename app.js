@@ -1,4 +1,4 @@
-let numeroLimite = 100;
+let numeroLimite = 50;
 let listaDeNumerosSorteados = [];
 let numeroSecreto = gerarNumeroAleatorio();
 
@@ -19,7 +19,7 @@ function exibirTextoNaTela(tag, texto) {
 
 
 exibirTextoNaTela('h1', 'Jogo do número secreto');
-exibirTextoNaTela('p', 'Descubra o número secreto entre 1 e 100!');
+exibirTextoNaTela('p', 'Descubra o número secreto entre 1 e 50!');
 let tentativa = 1;
 function verificarChute() {
     let chute = document.querySelector('input').value;
